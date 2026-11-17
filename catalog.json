@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.10.0",
-  "updated_at": "2026-11-11T00:00:00Z",
+  "catalog_version": "1.11.0",
+  "updated_at": "2026-11-17T00:00:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -2616,7 +2616,7 @@
           "status": "active",
           "id": "gemini-4-carbon",
           "name": "Gemini 4 Carbon",
-          "description": "Google's Gemini 4 Carbon model with the same introductory pricing as Gemini 4 Argon",
+          "description": "Google's strongest Gemini 4 reasoning model for long-horizon agentic workflows, advanced software engineering, and cyber defense",
           "family": "gemini-carbon",
           "attachment": true,
           "reasoning": true,
@@ -2633,6 +2633,9 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": true,
+          "knowledge": "2026-03",
+          "release_date": "2026-10-28",
+          "last_updated": "2026-11-10",
           "open_weights": false,
           "limit": {
             "context": 1048576,
@@ -2642,9 +2645,84 @@
             "input": 2,
             "output": 10,
             "cache_read": 0.1
+          }
+        },
+        "gemini-4-hydrogen": {
+          "model_key": "gemini-4-hydrogen",
+          "display_name": "Gemini 4 Hydrogen",
+          "provider": "google",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": true,
+            "tool_calling": true,
+            "structured_output": true,
+            "image_input": true,
+            "audio_input": true,
+            "video_input": true
           },
-          "release_date": "2026-11",
-          "last_updated": "2026-11"
+          "supported_endpoint_types": [
+            "google-gemini",
+            "openai"
+          ],
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "context_window": 1048576,
+          "max_output_tokens": 65536,
+          "input_price": 1.5,
+          "output_price": 7.5,
+          "cache_read_ratio": 0.05,
+          "cache_write_ratio": null,
+          "cache_write_1h_ratio": null,
+          "pricing_variants": {
+            "long_decode": {
+              "max_output_tokens": 1048576
+            }
+          },
+          "pricing_source": "manual",
+          "status": "active",
+          "id": "gemini-4-hydrogen",
+          "name": "Gemini 4 Hydrogen",
+          "description": "High-efficiency Gemini 4 model built for everyday coding, multimodal tasks, and agentic workflows with configurable thinking up to xhigh",
+          "family": "gemini-hydrogen",
+          "attachment": true,
+          "reasoning": true,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ]
+            }
+          ],
+          "tool_call": true,
+          "structured_output": true,
+          "temperature": true,
+          "knowledge": "2026-03",
+          "release_date": "2026-11-12",
+          "last_updated": "2026-11-12",
+          "open_weights": false,
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          },
+          "cost": {
+            "input": 1.5,
+            "output": 7.5,
+            "cache_read": 0.075
+          }
         },
         "gemma-4-26b-a4b-it": {
           "model_key": "gemma-4-26b-a4b-it",

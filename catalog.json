@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.12.0",
-  "updated_at": "2026-11-17T18:12:00Z",
+  "catalog_version": "1.13.0",
+  "updated_at": "2026-11-19T08:55:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -2722,6 +2722,99 @@
             "input": 1.5,
             "output": 7.5,
             "cache_read": 0.075
+          }
+        },
+        "gemini-4-neon": {
+          "model_key": "gemini-4-neon",
+          "display_name": "Gemini 4 Neon",
+          "provider": "google",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": true,
+            "tool_calling": true,
+            "structured_output": true,
+            "image_input": true,
+            "audio_input": true,
+            "video_input": true
+          },
+          "supported_endpoint_types": [
+            "google-gemini",
+            "openai"
+          ],
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "context_window": 1048576,
+          "max_output_tokens": 65536,
+          "input_price": 3.0,
+          "output_price": 15.0,
+          "cache_read_ratio": 0.05,
+          "cache_write_ratio": null,
+          "cache_write_1h_ratio": null,
+          "pricing_variants": {
+            "long_decode": {
+              "max_output_tokens": 1048576
+            },
+            "priority": {
+              "input_price": 5.4,
+              "output_price": 27.0,
+              "cache_read": 0.27
+            }
+          },
+          "pricing_source": "manual",
+          "status": "active",
+          "id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "description": "High-efficiency Gemini 4 reasoning model built for complex software engineering, agentic coding, multi-step tool use, and analytical workflows with configurable thinking up to xhigh",
+          "family": "gemini-neon",
+          "attachment": true,
+          "reasoning": true,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ]
+            }
+          ],
+          "tool_call": true,
+          "structured_output": true,
+          "temperature": true,
+          "knowledge": "2026-03",
+          "release_date": "2026-11-18",
+          "last_updated": "2026-11-18",
+          "open_weights": false,
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          },
+          "experimental": {
+            "modes": {
+              "fast": {
+                "cost": {
+                  "input": 5.4,
+                  "output": 27.0,
+                  "cache_read": 0.27
+                }
+              }
+            }
+          },
+          "cost": {
+            "input": 3.0,
+            "output": 15.0,
+            "cache_read": 0.15
           }
         },
         "gemma-4-26b-a4b-it": {

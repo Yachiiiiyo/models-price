@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.13.0",
-  "updated_at": "2026-11-19T08:55:00Z",
+  "catalog_version": "1.13.1",
+  "updated_at": "2026-11-26T12:30:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -8202,7 +8202,10 @@
             "output": 10.0,
             "cache_read": 0.2,
             "cache_write": 2.0
-          }
+          },
+          "aliases": [
+            "k3.1-pro"
+          ]
         },
         "kimi-k3.1-pro-highspeed": {
           "model_key": "kimi-k3.1-pro-highspeed",
@@ -8360,7 +8363,11 @@
             "output": 15,
             "cache_read": 0.3,
             "cache_write": 3
-          }
+          },
+          "aliases": [
+            "k3",
+            "k3-256k"
+          ]
         },
         "kimi-k2.7-code": {
           "model_key": "kimi-k2.7-code",

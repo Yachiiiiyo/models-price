@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.13.1",
-  "updated_at": "2026-11-26T12:30:00Z",
+  "catalog_version": "1.14.0",
+  "updated_at": "2026-12-08T09:34:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -2514,24 +2514,23 @@
           },
           "context_window": 1048576,
           "max_output_tokens": 65536,
-          "input_price": 2.0,
-          "output_price": 10.0,
+          "input_price": 4.0,
+          "output_price": 20.0,
           "cache_read_ratio": 0.05,
           "cache_write_ratio": null,
           "cache_write_1h_ratio": null,
           "pricing_variants": {
-            "standard_from_2026_12_01": {
-              "effective_from": "2026-12-01",
-              "input_price": 4.0,
-              "output_price": 20.0,
-              "cache_read": 0.2
-            },
             "long_decode": {
               "max_output_tokens": 1048576
+            },
+            "priority": {
+              "input_price": 7.2,
+              "output_price": 36.0,
+              "cache_read": 0.36
             }
           },
           "pricing_source": "manual",
-          "status": "active",
+          "status": "archived",
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "description": "Google's flagship Gemini 4 reasoning model for complex software engineering, math and science, multi-step agents, and long decode",
@@ -2559,10 +2558,21 @@
             "context": 1048576,
             "output": 65536
           },
+          "experimental": {
+            "modes": {
+              "fast": {
+                "cost": {
+                  "input": 7.2,
+                  "output": 36.0,
+                  "cache_read": 0.36
+                }
+              }
+            }
+          },
           "cost": {
-            "input": 2,
-            "output": 10,
-            "cache_read": 0.1
+            "input": 4.0,
+            "output": 20.0,
+            "cache_read": 0.2
           }
         },
         "gemini-4-carbon": {
@@ -2596,20 +2606,19 @@
           },
           "context_window": 1048576,
           "max_output_tokens": 65536,
-          "input_price": 2.0,
-          "output_price": 10.0,
+          "input_price": 4.0,
+          "output_price": 20.0,
           "cache_read_ratio": 0.05,
           "cache_write_ratio": null,
           "cache_write_1h_ratio": null,
           "pricing_variants": {
-            "standard_from_2026_12_01": {
-              "effective_from": "2026-12-01",
-              "input_price": 4.0,
-              "output_price": 20.0,
-              "cache_read": 0.2
-            },
             "long_decode": {
               "max_output_tokens": 1048576
+            },
+            "priority": {
+              "input_price": 7.2,
+              "output_price": 36.0,
+              "cache_read": 0.36
             }
           },
           "pricing_source": "manual",
@@ -2641,10 +2650,21 @@
             "context": 1048576,
             "output": 65536
           },
+          "experimental": {
+            "modes": {
+              "fast": {
+                "cost": {
+                  "input": 7.2,
+                  "output": 36.0,
+                  "cache_read": 0.36
+                }
+              }
+            }
+          },
           "cost": {
-            "input": 2,
-            "output": 10,
-            "cache_read": 0.1
+            "input": 4.0,
+            "output": 20.0,
+            "cache_read": 0.2
           }
         },
         "gemini-4-hydrogen": {
@@ -2686,6 +2706,11 @@
           "pricing_variants": {
             "long_decode": {
               "max_output_tokens": 1048576
+            },
+            "priority": {
+              "input_price": 2.7,
+              "output_price": 13.5,
+              "cache_read": 0.135
             }
           },
           "pricing_source": "manual",
@@ -2718,10 +2743,154 @@
             "context": 1048576,
             "output": 65536
           },
+          "experimental": {
+            "modes": {
+              "fast": {
+                "cost": {
+                  "input": 2.7,
+                  "output": 13.5,
+                  "cache_read": 0.135
+                }
+              }
+            }
+          },
           "cost": {
             "input": 1.5,
             "output": 7.5,
             "cache_read": 0.075
+          }
+        },
+        "gemini-4-live": {
+          "model_key": "gemini-4-live",
+          "display_name": "Gemini 4 Live",
+          "provider": "google",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": true,
+            "tool_calling": true,
+            "structured_output": false,
+            "image_input": true,
+            "audio_input": true,
+            "video_input": true
+          },
+          "supported_endpoint_types": [
+            "google-gemini"
+          ],
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "output": [
+              "text",
+              "audio"
+            ]
+          },
+          "context_window": 131072,
+          "max_output_tokens": 65536,
+          "input_price": 0.75,
+          "output_price": 4.5,
+          "cache_read_ratio": null,
+          "cache_write_ratio": null,
+          "cache_write_1h_ratio": null,
+          "pricing_variants": {
+            "image_video_input": {
+              "input_price": 1.0
+            }
+          },
+          "pricing_source": "manual",
+          "status": "active",
+          "id": "gemini-4-live",
+          "name": "Gemini 4 Live",
+          "description": "Real-time multimodal audio model on the Gemini Live API unifying fast default dialogue and configurable background thinking levels",
+          "family": "gemini-live",
+          "attachment": true,
+          "reasoning": true,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          ],
+          "tool_call": true,
+          "structured_output": false,
+          "temperature": true,
+          "release_date": "2026-12-02",
+          "last_updated": "2026-12-02",
+          "open_weights": false,
+          "limit": {
+            "context": 131072,
+            "output": 65536
+          },
+          "cost": {
+            "input": 0.75,
+            "output": 4.5,
+            "input_audio": 3.0,
+            "output_audio": 12.0
+          }
+        },
+        "gemini-4-live-translate": {
+          "model_key": "gemini-4-live-translate",
+          "display_name": "Gemini 4 Live Translate",
+          "provider": "google",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": false,
+            "tool_calling": false,
+            "structured_output": false,
+            "image_input": false,
+            "audio_input": true,
+            "video_input": false
+          },
+          "supported_endpoint_types": [
+            "google-gemini"
+          ],
+          "modalities": {
+            "input": [
+              "audio"
+            ],
+            "output": [
+              "audio",
+              "text"
+            ]
+          },
+          "context_window": 16384,
+          "max_output_tokens": 32768,
+          "input_price": 3.5,
+          "output_price": 21.0,
+          "cache_read_ratio": null,
+          "cache_write_ratio": null,
+          "cache_write_1h_ratio": null,
+          "pricing_source": "manual",
+          "status": "active",
+          "id": "gemini-4-live-translate",
+          "name": "Gemini 4 Live Translate",
+          "description": "Real-time speech-to-speech translation model on the Gemini Live API across 70+ languages with instant voice replication",
+          "family": "gemini-live",
+          "attachment": false,
+          "reasoning": false,
+          "tool_call": false,
+          "structured_output": false,
+          "temperature": true,
+          "release_date": "2026-12-02",
+          "last_updated": "2026-12-02",
+          "open_weights": false,
+          "limit": {
+            "context": 16384,
+            "output": 32768
+          },
+          "cost": {
+            "input": 3.5,
+            "output": 21.0,
+            "input_audio": 3.5,
+            "output_audio": 21.0
           }
         },
         "gemini-4-neon": {
@@ -5352,7 +5521,7 @@
             }
           },
           "pricing_source": "manual",
-          "status": "active",
+          "status": "archived",
           "id": "gemini-2.5-pro",
           "name": "Gemini 2.5 Pro",
           "description": "Google's proven reasoning model for coding, math, and multimodal analysis",
@@ -5630,7 +5799,7 @@
           "cache_write_ratio": null,
           "cache_write_1h_ratio": null,
           "pricing_source": "manual",
-          "status": "active",
+          "status": "archived",
           "id": "gemini-2.5-flash",
           "name": "Gemini 2.5 Flash",
           "description": "Fast Gemini workhorse for multimodal apps where latency and price matter",

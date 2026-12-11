@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.15.0",
-  "updated_at": "2026-12-08T09:46:00Z",
+  "catalog_version": "1.16.0",
+  "updated_at": "2026-12-11T19:53:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -9857,6 +9857,142 @@
                 "provider": {
                   "body": {
                     "service_tier": "ultrafast"
+                  }
+                }
+              }
+            }
+          },
+          "cost": {
+            "input": 8.0,
+            "output": 40.0,
+            "cache_read": 0.4,
+            "cache_write": 10.0,
+            "tiers": [
+              {
+                "input": 16.0,
+                "output": 60.0,
+                "cache_read": 0.8,
+                "cache_write": 20.0,
+                "tier": {
+                  "type": "context",
+                  "size": 272000
+                }
+              }
+            ],
+            "context_over_200k": {
+              "input": 16.0,
+              "output": 60.0,
+              "cache_read": 0.8,
+              "cache_write": 20.0
+            }
+          }
+        },
+        "gpt-6.3-astra": {
+          "model_key": "gpt-6.3-astra",
+          "display_name": "GPT-6.3 Astra",
+          "provider": "openai",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": true,
+            "tool_calling": true,
+            "structured_output": true,
+            "image_input": true,
+            "audio_input": true,
+            "video_input": true
+          },
+          "supported_endpoint_types": [
+            "openai",
+            "openai-response"
+          ],
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "audio",
+              "video",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "context_window": 1050000,
+          "max_output_tokens": 128000,
+          "input_price": 8.0,
+          "output_price": 40.0,
+          "cache_read_ratio": 0.05,
+          "cache_write_ratio": 1.25,
+          "cache_write_1h_ratio": null,
+          "pricing_variants": {
+            "cache_12h": {
+              "cache_write": 20.0
+            },
+            "input_over_272k": {
+              "input_price": 16.0,
+              "output_price": 60.0,
+              "cache_read": 0.8,
+              "cache_write": 20.0,
+              "cache_write_12h": 40.0
+            },
+            "fast": {
+              "input_price": 16.0,
+              "output_price": 80.0,
+              "cache_read": 0.8,
+              "cache_write": 20.0,
+              "cache_write_12h": 40.0
+            },
+            "fast_input_over_272k": {
+              "input_price": 32.0,
+              "output_price": 120.0,
+              "cache_read": 1.6,
+              "cache_write": 40.0,
+              "cache_write_12h": 80.0
+            }
+          },
+          "pricing_source": "manual",
+          "status": "active",
+          "id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "description": "GPT-6.3 Astra is OpenAI's flagship frontier model with native audio and video perception, persistent reasoning mode, and 25% faster speed for complex coding, research, and agentic workflows.",
+          "family": "gpt-astra",
+          "attachment": true,
+          "reasoning": true,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            }
+          ],
+          "tool_call": true,
+          "structured_output": true,
+          "temperature": false,
+          "knowledge": "2026-05-18",
+          "release_date": "2026-12-11",
+          "last_updated": "2026-12-11",
+          "open_weights": false,
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "experimental": {
+            "modes": {
+              "fast": {
+                "cost": {
+                  "input": 16.0,
+                  "output": 80.0,
+                  "cache_read": 0.8,
+                  "cache_write": 20.0
+                },
+                "provider": {
+                  "body": {
+                    "service_tier": "priority"
                   }
                 }
               }

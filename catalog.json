@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.16.0",
-  "updated_at": "2026-12-11T19:53:00Z",
+  "catalog_version": "1.16.1",
+  "updated_at": "2026-12-15T05:33:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -8213,7 +8213,7 @@
           "temperature": true,
           "knowledge": "2025-05",
           "release_date": "2026-09-10",
-          "last_updated": "2026-10-17",
+          "last_updated": "2026-12-14",
           "open_weights": true,
           "limit": {
             "context": 1000000,
@@ -8351,7 +8351,7 @@
           "temperature": true,
           "knowledge": "2025-05",
           "release_date": "2026-09-10",
-          "last_updated": "2026-10-17",
+          "last_updated": "2026-12-14",
           "open_weights": true,
           "limit": {
             "context": 1000000,
@@ -8362,7 +8362,11 @@
             "output": 0.6,
             "reasoning": 0.6,
             "cache_read": 0.003
-          }
+          },
+          "aliases": [
+            "deepseek-v4.1-flash-1017",
+            "deepseek-v4.1-flash-1214"
+          ]
         }
       }
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.16.1",
-  "updated_at": "2026-12-15T05:33:00Z",
+  "catalog_version": "1.17.0",
+  "updated_at": "2026-12-18T18:53:00Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -2984,6 +2984,103 @@
             "input": 3.0,
             "output": 15.0,
             "cache_read": 0.15
+          }
+        },
+        "gemini-helium": {
+          "model_key": "gemini-helium",
+          "display_name": "Gemini Helium",
+          "provider": "google",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": true,
+            "tool_calling": true,
+            "structured_output": true,
+            "image_input": true,
+            "audio_input": true,
+            "video_input": true
+          },
+          "supported_endpoint_types": [
+            "google-gemini",
+            "openai"
+          ],
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video",
+              "audio",
+              "pdf"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "context_window": 1048576,
+          "max_output_tokens": 65536,
+          "input_price": 1.5,
+          "output_price": 7.5,
+          "cache_read_ratio": 0.05,
+          "cache_write_ratio": null,
+          "cache_write_1h_ratio": null,
+          "pricing_variants": {
+            "long_decode": {
+              "max_output_tokens": 1048576
+            },
+            "priority": {
+              "input_price": 2.7,
+              "output_price": 13.5,
+              "cache_read": 0.135
+            }
+          },
+          "pricing_source": "manual",
+          "status": "active",
+          "aliases": [
+            "gemini-4-helium"
+          ],
+          "id": "gemini-helium",
+          "name": "Gemini Helium",
+          "description": "Fast, high-efficiency Gemini model built for high-volume workloads, parallel subagents, computer use, coding, and everyday tasks with five configurable thinking levels",
+          "family": "gemini-helium",
+          "attachment": true,
+          "reasoning": true,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "minimal",
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ]
+            }
+          ],
+          "tool_call": true,
+          "structured_output": true,
+          "temperature": true,
+          "knowledge": "2026-03",
+          "release_date": "2026-12-18",
+          "last_updated": "2026-12-18",
+          "open_weights": false,
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          },
+          "experimental": {
+            "modes": {
+              "fast": {
+                "cost": {
+                  "input": 2.7,
+                  "output": 13.5,
+                  "cache_read": 0.135
+                }
+              }
+            }
+          },
+          "cost": {
+            "input": 1.5,
+            "output": 7.5,
+            "cache_read": 0.075
           }
         },
         "gemma-4-26b-a4b-it": {

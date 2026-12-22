@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "1.18.0",
-  "updated_at": "2026-12-22T06:39:44Z",
+  "catalog_version": "1.19.0",
+  "updated_at": "2026-12-22T06:59:31Z",
   "brands": {
     "minimax": {
       "display_name": "minimax",
@@ -8638,6 +8638,80 @@
     "moonshotai-cn": {
       "display_name": "moonshotai-cn",
       "models": {
+        "kimi-k3.2-flash": {
+          "model_key": "kimi-k3.2-flash",
+          "display_name": "Kimi K3.2 Flash",
+          "provider": "moonshotai-cn",
+          "category": "chat",
+          "capabilities": {
+            "reasoning": true,
+            "tool_calling": true,
+            "structured_output": true,
+            "image_input": true,
+            "audio_input": false,
+            "video_input": true
+          },
+          "supported_endpoint_types": [
+            "openai",
+            "anthropic-messages"
+          ],
+          "modalities": {
+            "input": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "context_window": 1048576,
+          "max_output_tokens": null,
+          "input_price": 0.3,
+          "output_price": 1.2,
+          "cache_read_ratio": 0.02,
+          "cache_write_ratio": null,
+          "cache_write_1h_ratio": null,
+          "pricing_source": "manual",
+          "status": "active",
+          "id": "kimi-k3.2-flash",
+          "name": "Kimi K3.2 Flash",
+          "description": "First Kimi Flash model with 1M context, always-on thinking, and native image and video understanding built for speed, high-volume workloads, and parallel subagents",
+          "family": "kimi-k3.2",
+          "attachment": true,
+          "reasoning": true,
+          "reasoning_options": [
+            {
+              "type": "effort",
+              "values": [
+                "low",
+                "high",
+                "max"
+              ]
+            }
+          ],
+          "tool_call": true,
+          "interleaved": {
+            "field": "reasoning_content"
+          },
+          "structured_output": true,
+          "temperature": false,
+          "release_date": "2026-12-22",
+          "last_updated": "2026-12-22",
+          "open_weights": false,
+          "limit": {
+            "context": 1048576,
+            "output": null
+          },
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          },
+          "aliases": [
+            "k3.2-flash"
+          ]
+        },
         "kimi-k3.1-pro": {
           "model_key": "kimi-k3.1-pro",
           "display_name": "Kimi K3.1 Pro",
